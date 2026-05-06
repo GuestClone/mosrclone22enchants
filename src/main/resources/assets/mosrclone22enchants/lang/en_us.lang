@@ -1,0 +1,6 @@
+enchantment.ench_item_unbreakable=Unbreakable
+enchantment.ench_max_harv_lvl=Max Harvest Level
+enchantment.ench_invul_item=Invulnerable Item
+
+modifier.invulnerabletoolmod.name=Invulnerable Tool Mod
+modifier.invulnerabletoolmod.desc=Tool cannot take damage both Item and as a Entity Item

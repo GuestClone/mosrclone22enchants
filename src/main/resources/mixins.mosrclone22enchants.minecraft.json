@@ -1,0 +1,20 @@
+{
+  "required": true,
+  "compatibilityLevel": "JAVA_8",
+  "package": "rclone22.modsrc22.mosrclone22enchants.mixins.mixinspackages.minecraft",
+  "verbose": true,
+  "mixins": [
+
+  ],
+  "server": [
+  ],
+  "client": [
+  ],
+  "setSourceFile": true,
+  "minVersion": "0.8",
+  "target": "@env(DEFAULT)",
+  "refmap": "mixins.mosrclone22enchants.refmap.json",
+  "injectors": {
+    "defaultRequire": 0
+  }
+}
